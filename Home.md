@@ -4,7 +4,7 @@
 
 * [Project Description](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/wiki/Project-Description)
 * [Group Members](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/wiki/Group-Members)
-* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/wiki/Project-Work-Plan)
+* [Project Work Plan](https://docs.google.com/spreadsheets/d/1oIsodyseZd25tUpYZeeXcEEmPb4d0bXotD6vyyE_Pso/edit?pli=1#gid=1819134849)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/wiki/Literature-Review)
 * [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/wiki/Project-Web-Page)
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/wiki/Software-Requirements-Specification-(SRS))
