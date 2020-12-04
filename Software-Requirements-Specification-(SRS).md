@@ -94,6 +94,7 @@ User can do:
   - Run Project
   - Export parsed code
 
+![User-CLI](https://github.com/erhanyumer/Design-Parser/blob/gh-pages/Design_Parser_User_CLI.jpeg)
 
 3.2 Performance Requirements
 
