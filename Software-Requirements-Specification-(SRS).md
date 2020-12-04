@@ -60,7 +60,7 @@ The project is a library-like project, and it runs on runtime, so it can be slow
 
 Despite design parsing is a desolate field to study in Computer Science, hundreds of works have been done in past years. We decided to look to them as a team if they give inspiration to our team and we can catch their gap then fill them to make the design parsing field a greater area.
 
-3.1 External Interface Requirements
+**3.1 External Interface Requirements**
 
 3.1.1 System Interfaces
 
