@@ -16,6 +16,8 @@ Finally, we will create a CLI(Command Line Interface) to create new projects or 
 
 1.3 Definitions
 
+| Command | Description |
+| --- | --- |
 | OS | Operating System |
 | UI | User Interface |
 | CLI | Command Line Interface |
