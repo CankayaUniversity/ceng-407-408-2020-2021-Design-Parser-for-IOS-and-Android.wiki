@@ -16,6 +16,9 @@ Finally, we will create a CLI(Command Line Interface) to create new projects or 
 
 1.3 Definitions
 
+| OS | Operating System |
+| UI | User Interface |
+| CLI | Command Line Interface |
 
 1.4 Overview
 
@@ -55,7 +58,7 @@ The project is a library-like project, and it runs on runtime, so it can be slow
 
 Despite design parsing is a desolate field to study in Computer Science, hundreds of works have been done in past years. We decided to look to them as a team if they give inspiration to our team and we can catch their gap then fill them to make the design parsing field a greater area.
 
-3.1 External Interface Requiremnts**
+3.1 External Interface Requirements
 
 3.1.1 System Interfaces
 
@@ -74,7 +77,7 @@ Intel® Core™ i3 processor or Amd Phenom X4 processors, almost 100MB of disk s
 
 Minimum requirement is having Java Language and an IDE. Also macOS, Windows 7 or later or Linux.
 
-3.1.5 User CLI Use Case**
+3.1.5 User CLI Use Case
 
 User can do:
 
@@ -93,13 +96,13 @@ The minimum size of system requirements are as follows:
   - Java versions: Java 8
   - Compatible tools: Visual Studio Code, Eclipse, Android Studio, XCode
 
-3.3	Software System Attributes**
+3.3 Software System Attributes
 
 3.3.1 Reliability
 
 We did some reliability tests on our software and got almost the same running times at the same input sizes. So we can say our program is reliable and feasible.
 
-3.3.2	Availability
+3.3.2 Availability
 
 The program will work on Windows 7 or later, macOS and Linux.
 
