@@ -1,0 +1,1 @@
+(https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/blob/main/Documents/Design_Parser_Project_Report_Reviewed.pdf)
