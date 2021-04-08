@@ -47,7 +47,7 @@ Our main issue in the project is to save more time for people who code and make 
 
 2.2 Technologies Used
 
-We will use the Java programming language and compile Android codes, Android Studio, and XCode to compile iOS code, and Eclipse IDE to run our program. We may use Node.js according to our future needs. The project’s target platforms will be Windows, Linux and macOS.
+We will use the Java programming language and Maven library, compile Android codes, Android Studio, and XCode to compile iOS code, and Eclipse IDE to run our program. We may use Node.js according to our future needs. The project’s target platforms will be Windows, Linux and macOS.
 
 2.3 Architecture Design
 
