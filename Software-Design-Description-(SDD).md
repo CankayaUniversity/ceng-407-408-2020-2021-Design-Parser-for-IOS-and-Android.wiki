@@ -58,7 +58,7 @@ At the start of this project, we decided to use agile development methodology si
 - Class Diagram
 
 
-![Class-Diagram](https://github.com/erhanyumer/Design-Parser/blob/gh-pages/Parser_SDD_Class_Diagram.jpeg)
+![Class-Diagram](https://github.com/erhanyumer/Design-Parser/blob/gh-pages/Parser_SDD_New_Class_Diagram.jpeg)
 
 2.3.2 Architecture Design of Design Parser
 
