@@ -4,8 +4,8 @@
 - [**2. Overall Description**](#2-overall-description)
 - [**3. Requirements Definition**](#3-requirements-definition)
 - [**4. References**](#4-references)
-- [**5. Test Design Specification**](#4-test-design-specification)
-- [**6. Detailed Test Cases**](#4-detailed-test-cases)
+- [**5. Test Design Specification**](#5-test-design-specification)
+- [**6. Detailed Test Cases**](#6-detailed-test-cases)
 
 ### **1. Introduction**
 
