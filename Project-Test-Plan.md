@@ -96,9 +96,9 @@ Test Cases
 | Setup | Open terminal. |
 | Cleanup | Close terminal or enter "clean" command. |
 
-6.2 UI.CP
+6.2 UI.RP
 
-| TC ID | UI.CP |
+| TC ID | UI.RP |
 | --- | --- |
 | Purpose | Run the project. |
 | Requirements | 6.1 |
