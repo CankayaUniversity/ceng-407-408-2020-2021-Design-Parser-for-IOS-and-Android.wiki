@@ -78,9 +78,9 @@ Test Cases
 | UI.CP | High | Enter “parser-create” command. After entering, the project is created. |
 | UI.RP | High | Enter “parser-run” command. After entering, the project is runned. |
 | UI.XP | High | Enter “parser-export” command. After entering, the project is exported. |
-| UI.HLP | High | Enter “parser-create” command. After entering, a list of commands will appear. |
+| UI.HLP | High | Enter “parser-help” command. After entering, a list of commands will appear. |
 | UI.RT | High | Create and save proper design code. Then, the parser should be able to convert code. |
-| UI.SYN | High | Parser controls users’ code for validness at syntax. |
+| UI.SYN | High | Parser controls users’ code for validity at syntax. |
 
 ### **6. Detailed Test Cases**
 
