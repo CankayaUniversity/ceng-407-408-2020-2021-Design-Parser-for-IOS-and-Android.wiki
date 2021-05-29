@@ -96,7 +96,7 @@ Test Cases
 | Setup | Open terminal. |
 | Cleanup | Close terminal or enter "clean" command. |
 
-6.2 UI.RP
+6.2 UI.CP
 
 | TC ID | UI.CP |
 | --- | --- |
@@ -144,7 +144,7 @@ Test Cases
 | Setup | Write a proper program. |
 | Cleanup | Delete source code file or close terminal. |
 
-6.1 UI.SYN
+6.6 UI.SYN
 
 | TC ID | UI.SYN |
 | --- | --- |
