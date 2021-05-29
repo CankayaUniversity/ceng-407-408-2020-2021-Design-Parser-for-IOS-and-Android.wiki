@@ -9,7 +9,7 @@
 * [Project Web Page](https://erhanyumer.github.io/Design-Parser/)
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/wiki/Software-Requirements-Specification-(SRS))
 * [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/wiki/Software-Design-Description-(SDD))
-* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/blob/main/Documents/Design_Parser_Project_Report_Reviewed.pdf)
+* [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/blob/main/Documents/Design_Parser_Project_Report_Reviewed.pdf)
 * [Project Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/wiki/Project-Test-Plan)
 * [Project Test Results](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/wiki/Project-Test-Results)
 * [Installation Guide & User Manual](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Design-Parser-for-IOS-and-Android/blob/main/Documents/Design%20Parser%20Installation%20Guide%20%26%20User%20Manual.pdf)
